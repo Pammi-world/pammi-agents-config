@@ -29,7 +29,8 @@
       "pm-pammi",
       "claude",
       "content-pammi",
-      "visual-content-pammi"
+      "visual-content-pammi",
+      "social-network-pammi"
     ]
   },
   "models": {
